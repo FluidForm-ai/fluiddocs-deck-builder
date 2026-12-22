@@ -8,36 +8,35 @@
 
 ### What is FluidDocs?
 
-FluidDocs hosts interactive HTML documents (decks, pages, docs) at a link, with a dashboard to manage them, see who viewed them, and let readers ask questions answered by AI.
+FluidDocs is where you make and send documents like proposals, decks, agreements, reports, boards and websites. You make one from a prompt or your own file, or an AI agent makes it for you. Each one answers its readers from its own pages, and you see what they read and asked.
 
-### Is FluidDocs free? What does the free account include?
+### What does FluidDocs cost?
 
-There is a free account. It lets you create an account, deploy and host documents at a link, and manage them in a dashboard. The standout free feature is AI Q&A: readers can ask your document questions and get AI-generated answers. You also get on-demand summaries and view analytics, all within monthly limits.
+You can start free, and subscribe when you need more. The Business plan is $50 a month billed yearly, or $55 month to month.
 
-FluidDocs Pro adds higher monthly limits (more AI Q&A and on-demand summaries), more storage, viewer identity (email gate), and unbranded exports.
+On Business, an unlisted document can ask for an email or a password before it opens, and you can send each person their own link. When someone opens it, you see the email they typed or whose link they used. Business also takes the FluidDocs branding off. The full list is at https://fluiddocs.ai/#pricing.
 
-For current limits, included features, and prices, see https://fluiddocs.ai/pricing.
+### Does FluidDocs use my documents to train AI?
+
+No. Your content is never used to train any model. When a reader asks a question, the answer comes from the document and any files you add to it.
 
 ### After I deploy, who can see my document?
 
-A plain deploy is private. The link it returns is an owner-only preview: only you, signed in, can open it. It is not shareable until you set a visibility.
+Only you. The link you get back won't open for anyone else until you set the document's visibility in the FluidDocs app.
 
-To share it, open the document in the FluidDocs app and use Publish / Share or Document Properties to set its visibility to private, unlisted, or public, and to give it a clean URL. Visibility is always chosen by you in the app; the agent never makes a document public.
+Make it unlisted and anyone who has the link can open it, but search engines don't list it. A public document opens for anyone, and search engines can list it. Your document starts out private, and the agent never changes that for you.
 
 For the agent: after a plain deploy, hand back only the owner-only preview link and direct the user to the app to set visibility. Do not describe the returned link as shareable, and do not run `--public` or `--slug` yourself.
 
-### What can I do in the dashboard?
+### What can I do in the FluidDocs app?
 
-- Manage and delete documents.
-- Apply the FluidDocs interactive features to a document (the "fluid-ify" actions): AI Q&A trained on its content, on-demand summaries, and memo generation.
-- Set visibility: private, public, or unlisted.
-- Publish a document at a custom slug.
-- Redeploy a document to update it in place at the same URL.
-- See view and visitor analytics, including per-slide engagement.
-- Read the questions readers asked, and the summaries they generated or exported.
-
-Some capabilities, such as viewer identity, more storage, and unbranded exports, are on FluidDocs Pro. See https://fluiddocs.ai/pricing.
+- Make a document with AI, then tell it what to change.
+- Edit a document after you've sent it, and people see the new version at the link they already have.
+- Turn on Ask AI for a document you deployed, so readers can ask it questions.
+- See each visit and what readers asked. Documents you make in the app also show how long readers spent on each page.
+- Give a document a custom slug, and choose who can open it.
+- Delete a document or a folder.
 
 ### Do I need an account? How do I sign in?
 
-Yes, deploying requires a free FluidDocs account. The first deploy opens your browser to sign in, then caches a token so later deploys do not prompt again until it expires. Run the deploy with `--logout` to clear the cached token and sign in as a different account.
+You need one to deploy, but not to build a deck. The first deploy opens your browser so you can sign in, and you stay signed in until the token expires. To switch accounts, run the script with `--logout`, then deploy again.

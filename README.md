@@ -97,7 +97,7 @@ The skill walks the brief through intake, builds, runs three reviewers (Brand, C
 
 ## Deploy your deck
 
-Once you have a generated `.html` file, `scripts/deploy.sh` uploads it to [fluiddocs.ai](https://fluiddocs.ai) and returns a private link that only you can open. To share the deck, go to the FluidDocs app and choose who can open it. Auth happens once in your browser; the token is cached at `~/.config/fluiddocs/auth.json` and reused until it expires.
+Once you have a generated `.html` file, `scripts/deploy.sh` uploads it to [fluiddocs.ai](https://fluiddocs.ai) and returns a link that only you can open. To share the deck, set its visibility in the FluidDocs app. You sign in through your browser the first time, and the script reuses the token in `~/.config/fluiddocs/auth.json` until it expires.
 
 **Always pass `--name "Your Friendly Name"`.** Without it, the project shows up in your FluidDocs dashboard as the raw filename slug (e.g. `mushee-seed-pitch`), which is hard to scan later. With it, you get a real title (e.g. `Mushee · Seed Pitch`).
 
@@ -195,9 +195,11 @@ Three reviewers (Brand, Copy, Layout) sign off on every deck before release. Whe
 
 ## Put your deck online with FluidDocs
 
-The builder is fully standalone: every deck is a self-contained HTML file you own, no account required. If you also want it online, [FluidDocs](https://fluiddocs.ai) hosts the same HTML at a link. The link is private until you choose who can open it. Turn on **Ask AI** and readers can ask the deck a question and get the answer from its own pages. You see each visit and what people asked, and when you change the deck in the app, the link you sent shows the new version.
+Every deck you build is a single HTML file you own, and you don't need an account to make one. If you want it online, [FluidDocs](https://fluiddocs.ai) hosts the same file at a link. Nobody else can open it until you set its visibility in the FluidDocs app.
 
-You can start free, and subscribe when you need more. On the **Business** plan you can ask for an email or a password before a deck opens, give each person their own link, and take the FluidDocs branding off. [See what it costs](https://fluiddocs.ai/#pricing).
+Turn on **Ask AI** in the app, and the deck answers readers' questions from its own pages. You see each visit and what people asked. If you edit the deck after sending it, the same link shows the new version.
+
+You can start free, and subscribe when you need more. On the **Business** plan an unlisted deck can ask for an email or a password before it opens, and you can send each person their own link. The FluidDocs branding comes off too. [See pricing](https://fluiddocs.ai/#pricing).
 
 ---
 

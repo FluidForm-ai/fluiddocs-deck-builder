@@ -12,7 +12,7 @@ Documents for the age of AI. FluidDocs is where you make and send documents like
 
 ### What does FluidDocs cost?
 
-You can start free, and subscribe when you need more. The Business plan is $50 a month billed yearly, or $55 month to month. With it, you can ask for an email or a password before a document opens, and give each person their own link. Your report then shows the email they typed or whose link it was, and the FluidDocs branding comes off.
+You can start free, and subscribe when you need more. The Business plan is $50 a month billed yearly, or $55 month to month. With it, you can ask for an email or a password before an unlisted document opens, and give each person their own link. Each visit then shows the email they typed or whose link it was. You can also take the FluidDocs branding off.
 
 For everything included, see https://fluiddocs.ai/#pricing.
 
@@ -38,8 +38,9 @@ For the agent: after a plain deploy, hand back only the owner-only preview link 
 
 - Make a document from a prompt or your own file, then say what you want changed.
 - Update a document in place. The link people already have shows the new version.
-- See each visit and the questions readers asked. For documents made in FluidDocs, see how long readers spent on each page.
-- Give a document its own address, and choose who can open it.
+- Turn on Ask AI for a document you deployed, so readers can ask it questions.
+- See each visit and the questions readers asked. For documents you make in the app, see how long readers spent on each page.
+- Give a document a custom slug, and choose who can open it.
 - Delete a document or a folder.
 
 ### Do I need an account? How do I sign in?
